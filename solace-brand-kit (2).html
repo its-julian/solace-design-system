@@ -1,0 +1,1025 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Solace Peptides — Brand Kit</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@200;300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy:    #1a2e3b;
+    --navy2:   #0e1e28;
+    --sage:    #7aab96;
+    --sage2:   #5a8a78;
+    --sage3:   #a8c8bc;
+    --cream:   #f4f1ec;
+    --cream2:  #e8e3db;
+    --mist:    #c8d8d0;
+    --stone:   #8a9e96;
+    --white:   #ffffff;
+    --ink:     #1a2e3b;
+  }
+
+  * { margin:0; padding:0; box-sizing:border-box; }
+
+  body {
+    background: var(--cream);
+    color: var(--navy);
+    font-family: 'Jost', sans-serif;
+    font-weight: 300;
+  }
+
+  /* ── COVER ── */
+  .cover {
+    min-height: 100vh;
+    background: var(--navy2);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+    padding: 80px 40px;
+  }
+
+  .cover::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(ellipse at 20% 80%, rgba(122,171,150,.12) 0%, transparent 50%),
+      radial-gradient(ellipse at 80% 20%, rgba(122,171,150,.08) 0%, transparent 50%);
+  }
+
+  .cover-inner { position: relative; z-index: 2; text-align: center; max-width: 700px; }
+
+  .cover-eyebrow {
+    font-family: 'Space Mono', monospace;
+    font-size: 10px; letter-spacing: .45em;
+    text-transform: uppercase; color: var(--sage);
+    margin-bottom: 32px;
+  }
+
+  .cover-logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(56px, 12vw, 96px);
+    font-weight: 300; color: var(--cream);
+    letter-spacing: .12em; line-height: 1;
+    margin-bottom: 8px;
+  }
+
+  .cover-tagline {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic; font-size: 16px;
+    color: var(--sage); letter-spacing: .08em;
+    margin-bottom: 48px;
+  }
+
+  .cover-rule {
+    width: 60px; height: 1px;
+    background: var(--sage); opacity: .4;
+    margin: 0 auto 48px;
+  }
+
+  .cover-meta {
+    font-family: 'Space Mono', monospace;
+    font-size: 9px; letter-spacing: .3em;
+    text-transform: uppercase;
+    color: rgba(200,216,208,.35);
+    line-height: 2;
+  }
+
+  /* Decorative corner marks */
+  .corner { position: absolute; width: 32px; height: 32px; opacity: .2; }
+  .corner-tl { top: 40px; left: 40px; border-top: 1px solid var(--sage); border-left: 1px solid var(--sage); }
+  .corner-tr { top: 40px; right: 40px; border-top: 1px solid var(--sage); border-right: 1px solid var(--sage); }
+  .corner-bl { bottom: 40px; left: 40px; border-bottom: 1px solid var(--sage); border-left: 1px solid var(--sage); }
+  .corner-br { bottom: 40px; right: 40px; border-bottom: 1px solid var(--sage); border-right: 1px solid var(--sage); }
+
+  /* ── SECTION SHELL ── */
+  .section {
+    padding: 100px 6vw;
+    border-bottom: 1px solid var(--cream2);
+  }
+
+  .section.dark {
+    background: var(--navy2);
+    border-bottom: 1px solid rgba(255,255,255,.05);
+  }
+
+  .section-label {
+    font-family: 'Space Mono', monospace;
+    font-size: 9px; letter-spacing: .45em;
+    text-transform: uppercase;
+    color: var(--sage); margin-bottom: 16px;
+  }
+
+  .section-label.light { color: var(--sage); }
+
+  .section-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(32px, 5vw, 52px);
+    font-weight: 300; letter-spacing: .04em;
+    margin-bottom: 48px; line-height: 1.1;
+  }
+
+  .section-title.on-dark { color: var(--cream); }
+
+  /* ── 01 BRAND ESSENCE ── */
+  .essence-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 2px;
+    margin-bottom: 64px;
+  }
+
+  @media(max-width: 768px){ .essence-grid{ grid-template-columns: 1fr; } }
+
+  .essence-card {
+    background: var(--white);
+    padding: 40px 32px;
+  }
+
+  .essence-card:nth-child(2) { background: var(--navy); color: var(--cream); }
+  .essence-card:nth-child(2) .ec-body { color: rgba(200,216,208,.7); }
+
+  .ec-num {
+    font-family: 'Space Mono', monospace;
+    font-size: 9px; letter-spacing: .3em;
+    color: var(--sage); margin-bottom: 20px;
+  }
+
+  .ec-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 26px; font-weight: 400;
+    letter-spacing: .04em; margin-bottom: 14px;
+    line-height: 1.1;
+  }
+
+  .ec-body {
+    font-size: 13px; line-height: 1.75;
+    color: var(--stone); font-weight: 300;
+  }
+
+  /* ── 02 COLOUR PALETTE ── */
+  .palette-hero {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 3px;
+    height: 280px;
+    margin-bottom: 48px;
+  }
+
+  @media(max-width: 600px){ .palette-hero{ grid-template-columns:1fr; height:auto; } }
+
+  .palette-hero .swatch-lg {
+    position: relative; overflow: hidden;
+  }
+
+  .swatch-lg .sw-info {
+    position: absolute; bottom: 20px; left: 20px;
+  }
+
+  .sw-name {
+    font-family: 'Space Mono', monospace;
+    font-size: 9px; letter-spacing: .25em;
+    text-transform: uppercase; display: block;
+    margin-bottom: 4px;
+  }
+
+  .sw-hex {
+    font-family: 'Space Mono', monospace;
+    font-size: 11px; display: block;
+  }
+
+  .sw-on-dark .sw-name, .sw-on-dark .sw-hex { color: rgba(255,255,255,.55); }
+  .sw-on-light .sw-name, .sw-on-light .sw-hex { color: rgba(26,46,59,.4); }
+  .sw-on-sage .sw-name, .sw-on-sage .sw-hex { color: rgba(255,255,255,.65); }
+
+  .palette-row {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 3px;
+    margin-bottom: 48px;
+  }
+
+  @media(max-width: 600px){ .palette-row{ grid-template-columns: repeat(3,1fr); } }
+
+  .swatch-sm {
+    height: 80px;
+    position: relative;
+  }
+
+  .swatch-sm .sw-info {
+    position: absolute; bottom: 10px; left: 12px;
+  }
+
+  /* Colour usage rules */
+  .usage-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+  }
+
+  @media(max-width: 600px){ .usage-grid{ grid-template-columns:1fr; } }
+
+  .usage-card {
+    border: 1px solid var(--cream2);
+    padding: 28px;
+    background: var(--white);
+  }
+
+  .usage-card h4 {
+    font-family: 'Space Mono', monospace;
+    font-size: 9px; letter-spacing: .3em;
+    text-transform: uppercase; color: var(--sage);
+    margin-bottom: 16px;
+  }
+
+  .usage-example {
+    height: 56px; border-radius: 4px;
+    display: flex; align-items: center;
+    justify-content: center;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18px; letter-spacing: .15em;
+    margin-bottom: 12px;
+  }
+
+  .usage-rule {
+    font-size: 12px; line-height: 1.7;
+    color: var(--stone);
+  }
+
+  .usage-rule strong { color: var(--navy); font-weight: 500; }
+
+  /* ── 03 TYPOGRAPHY ── */
+  .type-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+    margin-bottom: 64px;
+  }
+
+  @media(max-width: 600px){ .type-grid{ grid-template-columns:1fr; } }
+
+  .type-card { }
+
+  .type-label {
+    font-family: 'Space Mono', monospace;
+    font-size: 9px; letter-spacing: .35em;
+    text-transform: uppercase; color: var(--sage);
+    margin-bottom: 20px;
+  }
+
+  .type-specimen-lg {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(36px, 6vw, 58px);
+    font-weight: 300; line-height: 1;
+    letter-spacing: .04em; color: var(--navy);
+    margin-bottom: 20px;
+  }
+
+  .type-specimen-body {
+    font-family: 'Jost', sans-serif;
+    font-size: 14px; font-weight: 300;
+    line-height: 1.8; color: var(--stone);
+    margin-bottom: 20px;
+  }
+
+  .type-meta {
+    font-family: 'Space Mono', monospace;
+    font-size: 9px; line-height: 1.9;
+    color: var(--mist); letter-spacing: .05em;
+  }
+
+  /* ── 04 LOGO CONCEPTS ── */
+  .logo-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3px;
+    margin-bottom: 48px;
+  }
+
+  @media(max-width: 600px){ .logo-grid{ grid-template-columns:1fr; } }
+
+  .logo-card {
+    padding: 60px 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 240px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .logo-num {
+    position: absolute; top: 20px; left: 20px;
+    font-family: 'Space Mono', monospace;
+    font-size: 9px; letter-spacing: .3em;
+    text-transform: uppercase; opacity: .3;
+  }
+
+  .logo-name-tag {
+    position: absolute; bottom: 20px; left: 0; right: 0;
+    text-align: center;
+    font-family: 'Space Mono', monospace;
+    font-size: 8px; letter-spacing: .3em;
+    text-transform: uppercase; opacity: .4;
+  }
+
+  /* Logo variant 1 — Light serif on cream */
+  .lv1 { background: var(--cream); }
+  .lv1 .logo-mark {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(32px, 6vw, 52px);
+    font-weight: 300; color: var(--navy);
+    letter-spacing: .22em; text-transform: uppercase;
+  }
+  .lv1 .logo-sub {
+    font-family: 'Space Mono', monospace;
+    font-size: 8px; letter-spacing: .5em;
+    text-transform: uppercase;
+    color: var(--sage); margin-top: 10px;
+  }
+
+  /* Logo variant 2 — White serif on navy */
+  .lv2 { background: var(--navy); }
+  .lv2 .logo-num { color: var(--sage); }
+  .lv2 .logo-mark {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(32px, 6vw, 52px);
+    font-weight: 300; color: var(--cream);
+    letter-spacing: .22em; text-transform: uppercase;
+  }
+  .lv2 .logo-sub {
+    font-family: 'Space Mono', monospace;
+    font-size: 8px; letter-spacing: .5em;
+    text-transform: uppercase;
+    color: var(--sage); margin-top: 10px;
+  }
+  .lv2 .logo-name-tag { color: var(--sage); }
+
+  /* Logo variant 3 — Minimal stacked on sage */
+  .lv3 { background: var(--sage2); }
+  .lv3 .logo-num { color: rgba(255,255,255,.4); }
+  .lv3 .logo-mark {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(32px, 6vw, 52px);
+    font-weight: 400; color: #fff;
+    letter-spacing: .18em; text-transform: uppercase;
+  }
+  .lv3 .logo-sub {
+    font-family: 'Space Mono', monospace;
+    font-size: 8px; letter-spacing: .5em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,.55); margin-top: 10px;
+  }
+  .lv3 .logo-name-tag { color: rgba(255,255,255,.35); }
+
+  /* Logo variant 4 — Italic on mist */
+  .lv4 { background: var(--mist); }
+  .lv4 .logo-mark {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(32px, 6vw, 52px);
+    font-style: italic; font-weight: 300;
+    color: var(--navy2);
+    letter-spacing: .12em; text-transform: uppercase;
+  }
+  .lv4 .logo-sub {
+    font-family: 'Space Mono', monospace;
+    font-size: 8px; letter-spacing: .5em;
+    text-transform: uppercase;
+    color: var(--navy2); opacity: .4; margin-top: 10px;
+  }
+  .lv4 .logo-name-tag { color: var(--navy); }
+
+  /* Logo variant 5 — Wordmark with line */
+  .lv5 {
+    background: var(--white);
+    grid-column: 1 / -1;
+    min-height: 160px;
+  }
+  .lv5 .logo-lockup {
+    display: flex; align-items: center; gap: 24px;
+  }
+  .lv5 .logo-line {
+    width: 1px; height: 40px;
+    background: var(--sage); opacity: .5;
+  }
+  .lv5 .logo-mark {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(28px, 5vw, 44px);
+    font-weight: 300; color: var(--navy);
+    letter-spacing: .18em; text-transform: uppercase;
+  }
+  .lv5 .logo-descriptor {
+    font-family: 'Space Mono', monospace;
+    font-size: 8px; letter-spacing: .4em;
+    text-transform: uppercase; color: var(--sage);
+    line-height: 2;
+  }
+  .lv5 .logo-name-tag { color: var(--stone); }
+
+  /* ── 05 SOCIAL MEDIA ── */
+  .social-intro {
+    max-width: 640px;
+    font-size: 15px; line-height: 1.8;
+    color: var(--stone); margin-bottom: 64px;
+  }
+
+  .social-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 24px;
+    margin-bottom: 64px;
+  }
+
+  @media(max-width: 768px){ .social-grid{ grid-template-columns:1fr; } }
+
+  .social-card {
+    background: var(--white);
+    border: 1px solid var(--cream2);
+    padding: 32px 28px;
+  }
+
+  .sc-platform {
+    font-family: 'Space Mono', monospace;
+    font-size: 9px; letter-spacing: .3em;
+    text-transform: uppercase; color: var(--sage);
+    margin-bottom: 12px;
+  }
+
+  .sc-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px; font-weight: 400;
+    color: var(--navy); margin-bottom: 14px;
+  }
+
+  .sc-body {
+    font-size: 12.5px; line-height: 1.75;
+    color: var(--stone); margin-bottom: 20px;
+  }
+
+  .sc-tag {
+    display: inline-block; padding: 4px 10px;
+    background: var(--cream); border-radius: 2px;
+    font-family: 'Space Mono', monospace;
+    font-size: 8px; letter-spacing: .2em;
+    color: var(--stone); margin: 2px;
+  }
+
+  /* Content pillars */
+  .pillar-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 3px;
+    margin-bottom: 64px;
+  }
+
+  @media(max-width: 768px){ .pillar-grid{ grid-template-columns: repeat(2,1fr); } }
+
+  .pillar-card {
+    padding: 36px 28px;
+    min-height: 220px;
+    display: flex; flex-direction: column;
+    justify-content: space-between;
+  }
+
+  .pc1 { background: var(--navy); }
+  .pc2 { background: var(--sage2); }
+  .pc3 { background: var(--cream2); }
+  .pc4 { background: var(--navy2); }
+
+  .pillar-num {
+    font-family: 'Space Mono', monospace;
+    font-size: 9px; letter-spacing: .3em;
+    margin-bottom: 24px;
+  }
+
+  .pillar-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px; font-weight: 400;
+    letter-spacing: .04em; line-height: 1.2;
+    margin-bottom: 12px;
+  }
+
+  .pillar-desc {
+    font-size: 11.5px; line-height: 1.7; opacity: .7;
+  }
+
+  .on-dark { color: var(--cream); }
+  .on-dark .pillar-num { color: var(--sage); }
+  .on-dark .pillar-desc { color: rgba(200,216,208,.7); }
+
+  .on-light { color: var(--navy); }
+  .on-light .pillar-num { color: var(--sage2); }
+  .on-light .pillar-desc { color: var(--stone); }
+
+  /* Caption examples */
+  .caption-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin-bottom: 64px;
+  }
+
+  @media(max-width: 600px){ .caption-grid{ grid-template-columns:1fr; } }
+
+  .caption-card {
+    background: var(--white);
+    border: 1px solid var(--cream2);
+    padding: 28px;
+  }
+
+  .caption-type {
+    font-family: 'Space Mono', monospace;
+    font-size: 8px; letter-spacing: .3em;
+    text-transform: uppercase; color: var(--sage);
+    margin-bottom: 14px;
+  }
+
+  .caption-text {
+    font-size: 13px; line-height: 1.8;
+    color: var(--navy); font-weight: 300;
+    margin-bottom: 14px; font-family: 'Jost', sans-serif;
+  }
+
+  .caption-tags {
+    font-size: 11px; color: var(--sage2);
+    font-family: 'Jost', sans-serif;
+    line-height: 1.8;
+  }
+
+  /* Don'ts */
+  .dont-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+  }
+
+  @media(max-width: 600px){ .dont-grid{ grid-template-columns:1fr; } }
+
+  .dont-card {
+    border: 1px solid #f0ddd8;
+    background: #fdf8f6;
+    padding: 24px;
+  }
+
+  .dont-card h4 {
+    font-family: 'Space Mono', monospace;
+    font-size: 8.5px; letter-spacing: .3em;
+    text-transform: uppercase; color: #c05030;
+    margin-bottom: 12px;
+  }
+
+  .dont-card p {
+    font-size: 12.5px; line-height: 1.7;
+    color: #7a5048;
+  }
+
+  /* ── FOOTER ── */
+  .kit-footer {
+    background: var(--navy2);
+    padding: 60px 6vw;
+    text-align: center;
+  }
+
+  .kit-footer .f-logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 28px; font-weight: 300;
+    color: var(--cream); letter-spacing: .2em;
+    margin-bottom: 8px;
+  }
+
+  .kit-footer .f-sub {
+    font-family: 'Space Mono', monospace;
+    font-size: 8px; letter-spacing: .4em;
+    text-transform: uppercase; color: var(--sage);
+    margin-bottom: 32px;
+  }
+
+  .kit-footer .f-meta {
+    font-family: 'Space Mono', monospace;
+    font-size: 8px; letter-spacing: .2em;
+    color: rgba(200,216,208,.2); line-height: 2;
+  }
+
+  /* Animations */
+  .fade-up {
+    opacity: 0; transform: translateY(20px);
+    animation: fu .8s ease forwards;
+  }
+  @keyframes fu { to { opacity:1; transform:translateY(0); } }
+  .d1{animation-delay:.1s} .d2{animation-delay:.2s}
+  .d3{animation-delay:.3s} .d4{animation-delay:.4s}
+</style>
+</head>
+<body>
+
+<!-- ══ COVER ══ -->
+<div class="cover">
+  <div class="corner corner-tl"></div>
+  <div class="corner corner-tr"></div>
+  <div class="corner corner-bl"></div>
+  <div class="corner corner-br"></div>
+  <div class="cover-inner">
+    <p class="cover-eyebrow fade-up d1">Brand Identity Kit · Version 1.0</p>
+    <h1 class="cover-logo fade-up d2">SOLACE</h1>
+    <p class="cover-tagline fade-up d3">Peptide Wellness · United Kingdom</p>
+    <div class="cover-rule fade-up d4"></div>
+    <p class="cover-meta fade-up d4">
+      Colour Palette &amp; Usage Rules<br>
+      Logo Concepts<br>
+      Social Media &amp; Content Direction<br>
+      ——<br>
+      Confidential · Internal Use Only
+    </p>
+  </div>
+</div>
+
+<!-- ══ 01 BRAND ESSENCE ══ -->
+<div class="section">
+  <p class="section-label">01 · Brand Essence</p>
+  <h2 class="section-title">What Solace stands for.</h2>
+  <div class="essence-grid">
+    <div class="essence-card">
+      <p class="ec-num">Mission</p>
+      <h3 class="ec-title">Feel like yourself again.</h3>
+      <p class="ec-body">Solace exists for every person who has felt the gap between who they are and who they could be. Not performance at any cost — restoration. The return to feeling well, energised and at home in your body.</p>
+    </div>
+    <div class="essence-card">
+      <p class="ec-num" style="color:var(--sage);">Positioning</p>
+      <h3 class="ec-title">Where science meets calm.</h3>
+      <p class="ec-body">Solace bridges clinical credibility and human warmth. Premium enough to trust, warm enough to love. Research-grade peptides without the cold, sterile feel of a pharmaceutical brand.</p>
+    </div>
+    <div class="essence-card">
+      <p class="ec-num">Values</p>
+      <h3 class="ec-title">Honest. Warm. Precise.</h3>
+      <p class="ec-body">We don't overpromise. We speak plainly about what peptides are and what they do. We treat every customer as someone intelligent who deserves real information — not hype.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ══ 02 COLOUR PALETTE ══ -->
+<div class="section" style="background:var(--white);">
+  <p class="section-label">02 · Colour Palette</p>
+  <h2 class="section-title">The Solace palette.</h2>
+
+  <!-- Hero swatches -->
+  <div class="palette-hero">
+    <div class="swatch-lg" style="background:var(--navy);">
+      <div class="sw-info sw-on-dark">
+        <span class="sw-name">Solace Navy</span>
+        <span class="sw-hex">#1A2E3B</span>
+      </div>
+    </div>
+    <div class="swatch-lg" style="background:var(--sage);">
+      <div class="sw-info sw-on-sage">
+        <span class="sw-name">Sage Green</span>
+        <span class="sw-hex">#7AAB96</span>
+      </div>
+    </div>
+    <div class="swatch-lg" style="background:var(--cream);">
+      <div class="sw-info sw-on-light">
+        <span class="sw-name">Warm Cream</span>
+        <span class="sw-hex">#F4F1EC</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Supporting swatches -->
+  <div class="palette-row">
+    <div class="swatch-sm" style="background:var(--navy2);">
+      <div class="sw-info sw-on-dark">
+        <span class="sw-name" style="font-size:8px;">Deep Navy</span>
+        <span class="sw-hex" style="font-size:9px;">#0E1E28</span>
+      </div>
+    </div>
+    <div class="swatch-sm" style="background:var(--sage2);">
+      <div class="sw-info sw-on-sage">
+        <span class="sw-name" style="font-size:8px;">Deep Sage</span>
+        <span class="sw-hex" style="font-size:9px;">#5A8A78</span>
+      </div>
+    </div>
+    <div class="swatch-sm" style="background:var(--sage3);">
+      <div class="sw-info sw-on-sage" style="bottom:8px;">
+        <span class="sw-name" style="font-size:8px;">Light Sage</span>
+        <span class="sw-hex" style="font-size:9px;">#A8C8BC</span>
+      </div>
+    </div>
+    <div class="swatch-sm" style="background:var(--mist);">
+      <div class="sw-info sw-on-light">
+        <span class="sw-name" style="font-size:8px;">Mist Blue</span>
+        <span class="sw-hex" style="font-size:9px;">#C8D8D0</span>
+      </div>
+    </div>
+    <div class="swatch-sm" style="background:var(--stone);">
+      <div class="sw-info sw-on-sage">
+        <span class="sw-name" style="font-size:8px;">Stone</span>
+        <span class="sw-hex" style="font-size:9px;">#8A9E96</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Colour roles -->
+  <div style="margin-bottom:48px;">
+    <p class="section-label" style="margin-bottom:24px;">Colour Roles</p>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:2px;">
+      <div style="background:var(--navy);padding:28px;">
+        <p style="font-family:'Space Mono',monospace;font-size:8px;letter-spacing:.3em;color:var(--sage);margin-bottom:10px;">PRIMARY</p>
+        <p style="font-family:'Cormorant Garamond',serif;font-size:18px;color:var(--cream);letter-spacing:.08em;">Solace Navy</p>
+        <p style="font-size:11px;color:rgba(200,216,208,.55);margin-top:8px;line-height:1.6;">Headers, logo, dark backgrounds, CTA buttons. The anchor of every composition.</p>
+      </div>
+      <div style="background:var(--sage);padding:28px;">
+        <p style="font-family:'Space Mono',monospace;font-size:8px;letter-spacing:.3em;color:rgba(255,255,255,.6);margin-bottom:10px;">ACCENT</p>
+        <p style="font-family:'Cormorant Garamond',serif;font-size:18px;color:#fff;letter-spacing:.08em;">Sage Green</p>
+        <p style="font-size:11px;color:rgba(255,255,255,.6);margin-top:8px;line-height:1.6;">Dividers, highlights, icon colour, hover states. Never used on large areas.</p>
+      </div>
+      <div style="background:var(--cream);padding:28px;border:1px solid var(--cream2);">
+        <p style="font-family:'Space Mono',monospace;font-size:8px;letter-spacing:.3em;color:var(--sage2);margin-bottom:10px;">BACKGROUND</p>
+        <p style="font-family:'Cormorant Garamond',serif;font-size:18px;color:var(--navy);letter-spacing:.08em;">Warm Cream</p>
+        <p style="font-size:11px;color:var(--stone);margin-top:8px;line-height:1.6;">Page backgrounds, card fills, breathing space. The warmth in the palette.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Usage rules -->
+  <p class="section-label" style="margin-bottom:24px;">Colour Usage Rules</p>
+  <div class="usage-grid">
+    <div class="usage-card">
+      <h4>✓ &nbsp;Primary Combination</h4>
+      <div class="usage-example" style="background:var(--navy);color:var(--cream);">SOLACE</div>
+      <p class="usage-rule"><strong>Navy background + Cream text.</strong> Use for hero sections, packaging, dark-mode social posts. The most premium expression of the brand.</p>
+    </div>
+    <div class="usage-card">
+      <h4>✓ &nbsp;Light Combination</h4>
+      <div class="usage-example" style="background:var(--cream);color:var(--navy);border:1px solid var(--cream2);">SOLACE</div>
+      <p class="usage-rule"><strong>Cream background + Navy text.</strong> Use for editorial content, product pages, email newsletters. Warm and approachable.</p>
+    </div>
+    <div class="usage-card">
+      <h4>✓ &nbsp;Accent Usage</h4>
+      <div class="usage-example" style="background:var(--white);color:var(--navy);border:1px solid var(--cream2);">
+        <span style="color:var(--sage2);">— </span>SOLACE<span style="color:var(--sage2);"> —</span>
+      </div>
+      <p class="usage-rule"><strong>Sage as accent only.</strong> Use for dividers, underlines, icon strokes, small labels. Never fill large areas with sage — it weakens the palette.</p>
+    </div>
+    <div class="usage-card">
+      <h4>✗ &nbsp;Avoid</h4>
+      <div class="usage-example" style="background:var(--sage);color:var(--navy);">SOLACE</div>
+      <p class="usage-rule"><strong>Never navy text on sage backgrounds.</strong> Never use bright white (#ffffff) as primary background — use Warm Cream instead. Never mix sage and cream as the only two colours.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ══ 03 TYPOGRAPHY ══ -->
+<div class="section">
+  <p class="section-label">03 · Typography</p>
+  <h2 class="section-title">Two typefaces. One voice.</h2>
+  <div class="type-grid">
+    <div class="type-card">
+      <p class="type-label">Display — Cormorant Garamond</p>
+      <div class="type-specimen-lg">Feel like<br><em>yourself</em><br>again.</div>
+      <p class="type-meta">
+        USE FOR: Headlines, brand name, product names, quotes<br>
+        WEIGHTS: Light (300), Regular (400)<br>
+        STYLE: Both upright and italic<br>
+        NEVER: Bold weight, small sizes under 18px
+      </p>
+    </div>
+    <div class="type-card">
+      <p class="type-label">Body — Jost</p>
+      <div class="type-specimen-body">
+        Solace peptides are research-grade compounds manufactured to the highest purity standards. Every product is third-party tested and designed to work with your body's own systems — not against them.<br><br>
+        For research use only. UK dispatched.
+      </div>
+      <p class="type-meta">
+        USE FOR: Body copy, product descriptions, UI text<br>
+        WEIGHTS: Light (300), Regular (400), Medium (500)<br>
+        STYLE: Upright only<br>
+        NEVER: Italic, Bold (600+) for body text
+      </p>
+    </div>
+  </div>
+  <div style="background:var(--navy);padding:40px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:20px;">
+    <div>
+      <p style="font-family:'Space Mono',monospace;font-size:8px;letter-spacing:.3em;color:var(--sage);margin-bottom:10px;">MONO — Space Mono</p>
+      <p style="font-family:'Space Mono',monospace;font-size:13px;color:var(--cream);letter-spacing:.1em;">FOR RESEARCH USE ONLY · UK · 99%+ PURITY</p>
+    </div>
+    <p style="font-size:11px;color:rgba(200,216,208,.4);max-width:280px;line-height:1.7;">Space Mono used exclusively for: labels, hex codes, small caps, technical specifications, "for research use only" disclaimers.</p>
+  </div>
+</div>
+
+<!-- ══ 04 LOGO CONCEPTS ══ -->
+<div class="section" style="background:var(--cream2);">
+  <p class="section-label">04 · Logo Concepts</p>
+  <h2 class="section-title">Five logo expressions.</h2>
+  <div class="logo-grid">
+
+    <div class="logo-card lv1">
+      <span class="logo-num">01</span>
+      <div style="text-align:center;">
+        <div class="logo-mark">SOLACE</div>
+        <div class="logo-sub">Peptide Wellness · UK</div>
+      </div>
+      <span class="logo-name-tag">Primary · Light Background</span>
+    </div>
+
+    <div class="logo-card lv2">
+      <span class="logo-num">02</span>
+      <div style="text-align:center;">
+        <div class="logo-mark">SOLACE</div>
+        <div class="logo-sub">Peptide Wellness · UK</div>
+      </div>
+      <span class="logo-name-tag">Primary · Dark Background</span>
+    </div>
+
+    <div class="logo-card lv3">
+      <span class="logo-num" style="color:rgba(255,255,255,.3);">03</span>
+      <div style="text-align:center;">
+        <div class="logo-mark">SOLACE</div>
+        <div class="logo-sub">Peptide Wellness · UK</div>
+      </div>
+      <span class="logo-name-tag" style="color:rgba(255,255,255,.3);">Accent · Sage Background</span>
+    </div>
+
+    <div class="logo-card lv4">
+      <span class="logo-num" style="color:var(--stone);">04</span>
+      <div style="text-align:center;">
+        <div class="logo-mark">Solace</div>
+        <div class="logo-sub">Peptide Wellness · UK</div>
+      </div>
+      <span class="logo-name-tag" style="color:var(--stone);">Italic · Mist Background</span>
+    </div>
+
+    <div class="logo-card lv5">
+      <span class="logo-num" style="color:var(--stone);">05</span>
+      <div class="logo-lockup">
+        <div class="logo-mark">SOLACE</div>
+        <div class="logo-line"></div>
+        <div class="logo-descriptor">
+          Peptide<br>Wellness<br>United Kingdom
+        </div>
+      </div>
+      <span class="logo-name-tag" style="color:var(--stone);">Lockup · Horizontal · White</span>
+    </div>
+
+  </div>
+
+  <div style="background:var(--white);padding:36px;border:1px solid var(--cream2);">
+    <p class="section-label" style="margin-bottom:20px;">Logo Usage Notes</p>
+    <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px;">
+      <div>
+        <p style="font-family:'Space Mono',monospace;font-size:8px;letter-spacing:.3em;color:var(--sage);margin-bottom:10px;">CLEAR SPACE</p>
+        <p style="font-size:12px;line-height:1.75;color:var(--stone);">Always maintain a minimum clear space equal to the height of the "S" in SOLACE around the logo on all sides.</p>
+      </div>
+      <div>
+        <p style="font-family:'Space Mono',monospace;font-size:8px;letter-spacing:.3em;color:var(--sage);margin-bottom:10px;">MINIMUM SIZE</p>
+        <p style="font-size:12px;line-height:1.75;color:var(--stone);">Never display the logo smaller than 80px wide on digital. Never smaller than 25mm on print.</p>
+      </div>
+      <div>
+        <p style="font-family:'Space Mono',monospace;font-size:8px;letter-spacing:.3em;color:var(--sage);margin-bottom:10px;">APPROVED COLOURS</p>
+        <p style="font-size:12px;line-height:1.75;color:var(--stone);">Navy on cream. Cream on navy. White on sage. Navy on mist. No other colour combinations.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ 05 SOCIAL MEDIA ══ -->
+<div class="section dark">
+  <p class="section-label light">05 · Social Media & Content</p>
+  <h2 class="section-title on-dark">Content that builds trust<br>and moves product.</h2>
+
+  <p class="social-intro" style="color:rgba(200,216,208,.6);">
+    Solace social is calm, considered and credible. We don't shout. We don't hype. We educate warmly, show real results, and position peptides as the intelligent choice for people who take their health seriously. Coming into UK summer, the content leans into transformation, energy and feeling your best — without ever making people feel bad about where they are now.
+  </p>
+
+  <!-- Platform strategy -->
+  <div class="social-grid">
+    <div class="social-card">
+      <p class="sc-platform">Instagram</p>
+      <h3 class="sc-title">Primary channel. Visual-first.</h3>
+      <p class="sc-body">Clean, editorial aesthetic. Navy and cream grid with sage accents. Mix of product shots, lifestyle imagery, educational carousels and before/after energy stories (not body transformation — energy and vitality). 4–5 posts per week.</p>
+      <span class="sc-tag">Feed Posts</span>
+      <span class="sc-tag">Reels</span>
+      <span class="sc-tag">Stories</span>
+      <span class="sc-tag">Carousels</span>
+    </div>
+    <div class="social-card">
+      <p class="sc-platform">TikTok</p>
+      <h3 class="sc-title">Growth channel. Education-first.</h3>
+      <p class="sc-body">Short, punchy, educational. "Did you know peptides..." hooks. Science explained simply. Day-in-the-life protocol content. Summer body prep angle. 1 min max. The visual style can be warmer and more casual than Instagram — same message, different energy.</p>
+      <span class="sc-tag">Education</span>
+      <span class="sc-tag">Protocol</span>
+      <span class="sc-tag">Results</span>
+      <span class="sc-tag">Summer</span>
+    </div>
+    <div class="social-card">
+      <p class="sc-platform">Facebook</p>
+      <h3 class="sc-title">Paid ads channel. Trust-first.</h3>
+      <p class="sc-body">Primary paid advertising platform for the 35–55 demographic. Clinical, trustworthy creative. Before/after testimonial style. GLP-1 weight management angles. Long-form ad copy that educates before selling. Lookalike audiences from email list.</p>
+      <span class="sc-tag">Paid Ads</span>
+      <span class="sc-tag">Retargeting</span>
+      <span class="sc-tag">GLP-1</span>
+      <span class="sc-tag">Trust</span>
+    </div>
+  </div>
+
+  <!-- Content pillars -->
+  <p class="section-label light" style="margin-bottom:24px;">Four Content Pillars</p>
+  <div class="pillar-grid">
+    <div class="pillar-card pc1">
+      <div>
+        <p class="pillar-num on-dark">Pillar 01</p>
+        <h3 class="pillar-title on-dark">Educate</h3>
+        <p class="pillar-desc on-dark">What peptides are. How they work. Which ones do what. Simple science, no jargon. Position Solace as the most trustworthy voice in the space.</p>
+      </div>
+      <p style="font-family:'Space Mono',monospace;font-size:8px;letter-spacing:.2em;color:var(--sage);opacity:.6;">40% of content</p>
+    </div>
+    <div class="pillar-card pc2">
+      <div>
+        <p class="pillar-num on-dark">Pillar 02</p>
+        <h3 class="pillar-title on-dark">Inspire</h3>
+        <p class="pillar-desc on-dark">Summer lifestyle content. Energy, vitality, looking and feeling your best. Not body shaming — aspiration. The best version of you, not someone else's idea of perfect.</p>
+      </div>
+      <p style="font-family:'Space Mono',monospace;font-size:8px;letter-spacing:.2em;color:rgba(255,255,255,.4);">30% of content</p>
+    </div>
+    <div class="pillar-card pc3">
+      <div>
+        <p class="pillar-num on-light">Pillar 03</p>
+        <h3 class="pillar-title on-light">Prove</h3>
+        <p class="pillar-desc on-light">Customer results. Testimonials. Protocol breakdowns. Before/after energy and wellness stories. Real people, real results. The social proof engine that converts browsers to buyers.</p>
+      </div>
+      <p style="font-family:'Space Mono',monospace;font-size:8px;letter-spacing:.2em;color:var(--sage2);">20% of content</p>
+    </div>
+    <div class="pillar-card pc4">
+      <div>
+        <p class="pillar-num on-dark">Pillar 04</p>
+        <h3 class="pillar-title on-dark">Convert</h3>
+        <p class="pillar-desc on-dark">Product-led content. New drops, restock alerts, limited availability, bundles. Direct response creative. Always backed by a week of education and inspiration first.</p>
+      </div>
+      <p style="font-family:'Space Mono',monospace;font-size:8px;letter-spacing:.2em;color:var(--sage);opacity:.6;">10% of content</p>
+    </div>
+  </div>
+
+  <!-- Caption examples -->
+  <p class="section-label light" style="margin-bottom:24px;">Caption Voice Examples</p>
+  <div class="caption-grid">
+    <div class="caption-card">
+      <p class="caption-type">Instagram · Educational</p>
+      <p class="caption-text">Most people don't realise how quickly GHK-Cu works on skin.<br><br>Within 4 weeks of consistent use, studies show measurable improvements in skin elasticity, collagen density and wound healing — the same mechanisms that keep skin looking younger for longer.<br><br>This is why it's in our Solace protocol for summer.</p>
+      <p class="caption-tags">#SolacePeptides #GHKCu #SkinHealth #PeptideScience #LongevityUK</p>
+    </div>
+    <div class="caption-card">
+      <p class="caption-type">Instagram · Lifestyle / Summer</p>
+      <p class="caption-text">Six weeks to summer.<br><br>Not a crash. Not a quick fix. A protocol that works with your body — supporting fat metabolism, recovery, energy and skin health simultaneously.<br><br>This is what Solace is built for.</p>
+      <p class="caption-tags">#SolacePeptides #SummerProtocol #Retatrutide #BPC157 #UKWellness</p>
+    </div>
+    <div class="caption-card">
+      <p class="caption-type">TikTok Hook</p>
+      <p class="caption-text">The peptide your body already makes — but stops producing after 30.<br><br>[Cut to: what Ipamorelin does, what it feels like after 4 weeks, how to use it]<br><br>Link in bio to learn more.</p>
+      <p class="caption-tags">#Peptides #Ipamorelin #BodyOptimisation #SolaceUK</p>
+    </div>
+    <div class="caption-card">
+      <p class="caption-type">Facebook Ad · Trust</p>
+      <p class="caption-text">If you've tried everything for weight and nothing has stuck, this might be why.<br><br>GLP-1 peptides work on the hunger and metabolism pathways directly — not willpower, not calorie restriction. The science is there. The results are real.<br><br>Solace Retatrutide. 99%+ purity. UK dispatched. Research grade.</p>
+      <p class="caption-tags">CTA: Learn More → Product Page</p>
+    </div>
+  </div>
+
+  <!-- Don'ts -->
+  <p class="section-label light" style="margin-bottom:24px;">Content Don'ts</p>
+  <div class="dont-grid">
+    <div class="dont-card">
+      <h4>✗ &nbsp;No before/after body images</h4>
+      <p>Before/after body comparison imagery triggers ad rejection and puts people off. Focus on energy, vitality, lifestyle — not body transformation photography.</p>
+    </div>
+    <div class="dont-card">
+      <h4>✗ &nbsp;No medical claims</h4>
+      <p>Never claim to treat, cure or diagnose any condition. Always include "for research use only." Educate on mechanisms, not outcomes. Let the science speak without making medical promises.</p>
+    </div>
+    <div class="dont-card">
+      <h4>✗ &nbsp;No aggressive sales tone</h4>
+      <p>Solace doesn't shout. No "BUY NOW — LIMITED STOCK" desperation energy. Scarcity can be real but it's communicated calmly. The brand's calm confidence is the most powerful selling tool.</p>
+    </div>
+    <div class="dont-card">
+      <h4>✗ &nbsp;No off-brand visuals</h4>
+      <p>No stock photography of people in pain. No harsh gym aesthetics. No clinical/hospital imagery. Every visual should feel calm, premium, aspirational — warm cream and navy energy throughout.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ══ FOOTER ══ -->
+<div class="kit-footer">
+  <div class="f-logo">SOLACE</div>
+  <div class="f-sub">Peptide Wellness · United Kingdom</div>
+  <p class="f-meta">
+    Brand Kit v1.0 · Confidential · Internal Use Only<br>
+    Colour Palette &amp; Usage Rules · Logo Concepts · Social Media Direction<br>
+    ——<br>
+    For Research Use Only
+  </p>
+</div>
+
+</body>
+</html>
